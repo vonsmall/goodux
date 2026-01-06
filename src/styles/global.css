@@ -1,0 +1,63 @@
+/* Global design tokens for GoodUX */
+
+:root {
+  /* Core colours */
+  --bg: #0b1220;                 /* page background */
+  --panel: rgba(255, 255, 255, 0.06);
+  --text: #ffffff;
+  --muted: rgba(255, 255, 255, 0.82);
+  --border: rgba(255, 255, 255, 0.14);
+
+  /* Accessibility */
+  --focus: #ffd54a;              /* high-visibility focus colour */
+
+  /* Typography */
+  --font-sans: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  /* Optional: consistency helpers (not required, but handy) */
+  --radius-lg: 1.25rem;
+  --radius-md: 0.9rem;
+}
+
+/* Baseline page styling */
+html {
+  color-scheme: dark; /* tells the browser we're on a dark UI (form controls etc.) */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  text-rendering: optimizeLegibility;
+}
+
+/* Make focus visible everywhere (keyboard users will thank you) */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+/* Optional: nicer link defaults */
+a {
+  color: inherit;
+  text-underline-offset: 0.15em;
+}
+
+/* Skip link: visible on focus only */
+.skip-link {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: #ffffff;
+  color: #000000;
+  border-radius: 0.5rem;
+  transform: translateY(-200%);
+  transition: transform 0.15s ease;
+  z-index: 1000;
+}
+
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
