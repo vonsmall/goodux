@@ -1,0 +1,39 @@
+---
+/* No props needed yet */
+---
+
+<section class="footer" aria-labelledby="hero-title">
+  <div class="footer__inner">
+    <div class="footer__panel">
+        <p class="footer__tagline">
+            Last updated: January 2026
+        </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .footer {
+    padding: clamp(3rem, 6vw, 5rem) 1.25rem;
+  }
+
+  .footer__inner {
+    max-width: 72rem;
+    margin: 0 auto;
+  }
+
+  .footer__panel {
+    border: 1px solid var(--border);
+    background: var(--panel);
+    border-radius: 1.25rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+  }
+
+  .footer__tagline {
+    margin-top: 0.75rem;
+    max-width: 60ch;
+    font-size: clamp(1.05rem, 1.6vw, 1.25rem);
+    line-height: 1.55;
+    color: var(--muted);
+  }
+</style>
